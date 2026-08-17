@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Khan Islamic Channel | Official Website</title>
+  <meta name="description" content="Khan Islamic Channel - Quran, Hadith, Naat, Wazifa, Duain and Islamic knowledge.">
+  <meta name="theme-color" content="#071c15">
+
+  <style>
+    :root {
+      --bg: #071c15;
+      --bg2: #0b291f;
+      --card: #0d3327;
+      --gold: #d6ad55;
+      --gold2: #f2d58b;
+      --text: #f7f3e8;
+      --muted: #b9c8c0;
+      --white: #ffffff;
+      --border: rgba(214,173,85,.22);
+      --shadow: 0 15px 45px rgba(0,0,0,.28);
+    }
+
+    * {<a class="btn btn-outline" href="https://youtube.com/@rkkhan786-i3t?si=kZOPU5jogMlm3Kjg" target="_blank">
+  ▶ Visit YouTube Channel
+</a>
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(214,173,85,.10), transparent 30%),
+        linear-gradient(135deg, var(--bg), #04110d);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1150px, 92%);
+      margin: auto;
+    }
+
+    /* NAVBAR */
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(4,17,13,.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .navbar {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--gold2);
+    }
+
+    .logo-icon {
+      width: 45px;
+      height: 45px;
+      border: 2px solid var(--gold);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 22px;
+      background: rgba(214,173,85,.08);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    nav a {
+      color: #e8eee9;
+      font-size: 14px;
+      transition: .3s;
+    }
+
+    nav a:hover {
+      color: var(--gold2);
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      color: var(--gold2);
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 20px;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 130px 0 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      border: 1px solid rgba(214,173,85,.10);
+      border-radius: 50%;
+      right: -180px;
+      top: 100px;
+      box-shadow:
+        0 0 0 50px rgba(214,173,85,.03),
+        0 0 0 100px rgba(214,173,85,.02);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 850px;
+    }
+
+    .bismillah {
+      font-size: 34px;
+      color: var(--gold2);
+      margin-bottom: 18px;
+      direction: rtl;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 7vw, 78px);
+      line-height: 1.05;
+      color: var(--gold2);
+      text-shadow: 0 5px 25px rgba(0,0,0,.35);
+      margin-bottom: 18px;
+    }
+
+    .hero h2 {
+      font-size: clamp(18px, 3vw, 28px);
+      font-weight: 400;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 650px;
+      margin: auto;
+      font-size: 17px;
+    }
+
+    .buttons {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 23px;
+      border-radius: 8px;
+      border: 1px solid var(--gold);
+      transition: .3s;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: #071c15;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold2);
+      transform: translateY(-3px);
+    }
+
+    .btn-outline {
+      color: var(--gold2);
+    }
+
+    .btn-outline:hover {
+      background: rgba(214,173,85,.1);
+      transform: translateY(-3px);
+    }
+
+    /* SECTIONS */
+
+    section {
+      padding: 90px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-title span {
+      color: var(--gold);
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+    }
+
+    .section-title h2 {
+      font-size: 38px;
+      color: var(--gold2);
+      margin: 5px 0 10px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+    }
+
+    /* CARDS */
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: linear-gradient(145deg, rgba(13,51,39,.95), rgba(7,28,21,.95));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      transition: .35s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(214,173,85,.55);
+    }
+
+    .card-icon {
+      width: 58px;
+      height: 58px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: rgba(214,173,85,.10);
+      border: 1px solid var(--border);
+      font-size: 27px;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      color: var(--gold2);
+      margin-bottom: 10px;
+      font-size: 21px;
+    }
+
+    .card p {
+      color: var(--muted);
+    }
+
+    /* QUOTE */
+
+    .quote {
+      background:
+        linear-gradient(rgba(5,20,15,.88), rgba(5,20,15,.88)),
+        radial-gradient(circle, #164d3b, #06160f);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .quote-box {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .quote-arabic {
+      font-size: 32px;
+      line-height: 2;
+      direction: rtl;
+      color: var(--gold2);
+      margin-bottom: 20px;
+    }
+
+    .quote p {
+      color: var(--muted);
+    }
+
+    /* VIDEO */
+
+    .video-card {
+      overflow: hidden;
+      padding: 0;
+    }
+
+    .video-thumb {
+      height: 190px;
+      display: grid;
+      place-items: center;
+      background:
+        linear-gradient(135deg, #123c2e, #061710);
+      font-size: 52px;
+      color: var(--gold2);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .video-content {
+      padding: 22px;
+    }
+
+    /* ABOUT */
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 45px;
+      align-items: center;
+    }
+
+    .about-box {
+      background: rgba(13,51,39,.65);
+      border: 1px solid var(--border);
+      padding: 35px;
+      border-radius: 18px;
+    }
+
+    .about h2 {
+      color: var(--gold2);
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .about p {
+      color: var(--muted);
+      margin-bottom: 15px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .stat {
+      padding: 25px;
+      border: 1px solid var(--border);
+      background: rgba(214,173,85,.05);
+      border-radius: 14px;
+      text-align: center;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 32px;
+      color: var(--gold2);
+    }
+
+    .stat span {
+      color: var(--muted);
+    }
+
+    /* CONTACT */
+
+    .contact-box {
+      max-width: 800px;
+      margin: auto;
+      background: rgba(13,51,39,.65);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 35px;
+    }
+
+    form {
+      display: grid;
+      gap: 15px;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      background: #061810;
+      border: 1px solid var(--border);
+      color: white;
+      padding: 14px;
+      border-radius: 9px;
+      outline: none;
+      font-size: 15px;
+    }
+
+    textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: var(--gold);
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 45px 0 25px;
+      background: #030d09;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-content {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 35px;
+    }
+
+    footer h3 {
+      color: var(--gold2);
+      margin-bottom: 12px;
+    }
+
+    footer p,
+    footer a {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    footer a {
+      display: block;
+      margin: 7px 0;
+    }
+
+    footer a:hover {
+      color: var(--gold2);
+    }
+
+    .copyright {
+      text-align: center;
+      border-top: 1px solid var(--border);
+      margin-top: 35px;
+      padding-top: 20px;
+      color: #83958d;
+      font-size: 13px;
+    }
+
+    /* BACK TO TOP */
+
+    #topBtn {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 45px;
+      height: 45px;
+      border: 1px solid var(--gold);
+      background: var(--gold);
+      color: #071c15;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+      z-index: 999;
+      font-size: 20px;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 850px) {
+      .menu-btn {
+        display: block;
+      }
+
+      nav {
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: #061810;
+        flex-direction: column;
+        padding: 25px;
+        display: none;
+        border-bottom: 1px solid var(--border);
+      }
+
+      nav.active {
+        display: flex;
+      }
+
+      .grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .about {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-content {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 580px) {
+      section {
+        padding: 65px 0;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-content {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 43px;
+      }
+
+      .bismillah {
+        font-size: 27px;
+      }
+
+      .quote-arabic {
+        font-size: 24px;
+      }
+
+      .contact-box,
+      .about-box {
+        padding: 23px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="container navbar">
+
+      <a href="#home" class="logo">
+        <div class="logo-icon">☪</div>
+        <span>KHAN ISLAMIC CHANNEL</span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn">☰</button>
+
+      <nav id="nav">
+        <a href="#home">Home</a>
+        <a href="#islamic">Islamic</a>
+        <a href="#naat">Naat</a>
+        <a href="#videos">Videos</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
+
+      <div class="bismillah">
+        بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+      </div>
+
+      <h1>KHAN ISLAMIC CHANNEL</h1>
+
+      <h2>Quran • Hadith • Naat • Wazifa • Islamic Knowledge</h2>
+
+      <p>
+        Welcome to the official website of Khan Islamic Channel.
+        Explore beautiful Islamic content, Quranic reminders,
+        authentic Hadith, Duain, Wazaif and Naat-e-Pak.
+      </p>
+
+      <div class="buttons">
+        <a class="btn btn-primary" href="#islamic">Explore Islamic Content</a>
+
+        <!-- Replace # with your actual YouTube channel URL -->
+        <a class="btn btn-outline" href="#" target="_blank">
+          ▶ Visit YouTube Channel
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ISLAMIC CONTENT -->
+  <section id="islamic">
+
+    <div class="container">
+
+      <div class="section-title">
+        <span>Islamic Knowledge</span>
+        <h2>Learn & Remember</h2>
+        <p>Beautiful reminders for every Muslim.</p>
+      </div>
+
+      <div class="grid">
+
+        <div class="card">
+          <div class="card-icon">📖</div>
+          <h3>Quran & Hadith</h3>
+          <p>
+            Read and learn from Quranic verses and authentic Islamic
+            teachings and reminders.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🤲</div>
+          <h3>Wazifa & Duain</h3>
+          <p>
+            Discover beautiful Duain and daily Islamic reminders
+            for your spiritual life.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🕌</div>
+          <h3>Islamic History</h3>
+          <p>
+            Explore important events, personalities and lessons
+            from Islamic history.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🕋</div>
+          <h3>Makkah & Madinah</h3>
+          <p>
+            Experience beautiful Islamic stories and content related
+            to the holy cities.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🌙</div>
+          <h3>Ramadan</h3>
+          <p>
+            Ramadan reminders, Duain, Fazail and beneficial Islamic
+            knowledge.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">❤️</div>
+          <h3>Daily Reminder</h3>
+          <p>
+            Short Islamic reminders to bring peace, hope and
+            positivity into your day.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- QURAN QUOTE -->
+  <section class="quote">
+
+    <div class="container quote-box">
+
+      <div class="quote-arabic">
+        فَإِنَّ مَعَ الْعُسْرِ يُسْرًا
+      </div>
+
+      <p>
+        “Indeed, with hardship comes ease.”
+      </p>
+
+      <br>
+
+      <small>
+        — Qur'an 94:5
+      </small>
+
+    </div>
+
+  </section>
+
+
+  <!-- NAAT -->
+  <section id="naat">
+
+    <div class="container">
+
+      <div class="section-title">
+        <span>Beautiful Recitations</span>
+        <h2>Naat-e-Pak</h2>
+        <p>Listen to beautiful Islamic devotional content.</p>
+      </div>
+
+      <div class="grid">
+
+        <div class="card">
+          <div class="card-icon">🎙️</div>
+          <h3>Naam-e-Muhammad ﷺ</h3>
+          <p>
+            Beautiful Naat-e-Pak dedicated to the beloved Prophet
+            Muhammad ﷺ.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🌹</div>
+          <h3>Salat-o-Salam</h3>
+          <p>
+            Peace and blessings upon our beloved Prophet Muhammad ﷺ.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">✨</div>
+          <h3>Islamic Nasheeds</h3>
+          <p>
+            Peaceful and inspiring Islamic devotional content.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- VIDEOS -->
+  <section id="videos">
+
+    <div class="container">
+
+      <div class="section-title">
+        <span>Watch Now</span>
+        <h2>Latest Islamic Videos</h2>
+        <p>Watch our latest videos on YouTube.</p>
+      </div>
+
+      <div class="grid">
+
+        <div class="card video-card">
+          <div class="video-thumb">▶</div>
+          <div class="video-content">
+            <h3>Islamic Reminder</h3>
+            <p>
+              A beautiful reminder for your daily life.
+            </p>
+            <br>
+            <a href="#" class="btn btn-outline">Watch Video</a>
+          </div>
+        </div>
+
+        <div class="card video-card">
+          <div class="video-thumb">▶</div>
+          <div class="video-content">
+            <h3>Quran & Hadith</h3>
+            <p>
+              Learn important lessons from Islamic teachings.
+            </p>
+            <br>
+            <a href="#" class="btn btn-outline">Watch Video</a>
+          </div>
+        </div>
+
+        <div class="card video-card">
+          <div class="video-thumb">▶</div>
+          <div class="video-content">
+            <h3>Naat-e-Pak</h3>
+            <p>
+              Listen to beautiful Naat-e-Pak.
+            </p>
+            <br>
+            <a href="#" class="btn btn-outline">Watch Video</a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ABOUT -->
+  <section id="about">
+
+    <div class="container about">
+
+      <div class="about-box">
+
+        <h2>About Khan Islamic Channel</h2>
+
+        <p>
+          Khan Islamic Channel is dedicated to sharing beneficial
+          Islamic content with viewers around the world.
+        </p>
+
+        <p>
+          Our aim is to spread beautiful Islamic reminders,
+          Quranic teachings, Hadith, Naat, Duain and educational
+          Islamic content.
+        </p>
+
+        <p>
+          May Allah accept our efforts and guide us all towards
+          the straight path. Ameen.
+        </p>
+
+      </div>
+
+      <div class="stats">
+
+        <div class="stat">
+          <strong>100%</strong>
+          <span>Islamic Content</span>
+        </div>
+
+        <div class="stat">
+          <strong>24/7</strong>
+          <span>Islamic Reminders</span>
+        </div>
+
+        <div class="stat">
+          <strong>🌙</strong>
+          <span>Peace & Guidance</span>
+        </div>
+
+        <div class="stat">
+          <strong>ﷺ</strong>
+          <span>Love for Prophet ﷺ</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CONTACT -->
+  <section id="contact">
+
+    <div class="container">
+
+      <div class="section-title">
+        <span>Get In Touch</span>
+        <h2>Contact Us</h2>
+        <p>Have a question or suggestion? Send us a message.</p>
+      </div>
+
+      <div class="contact-box">
+
+        <form id="contactForm">
+
+          <input
+            type="text"
+            id="name"
+            placeholder="Your Name"
+            required
+          >
+
+          <input
+            type="email"
+            id="email"
+            placeholder="Your Email"
+            required
+          >
+
+          <textarea
+            id="message"
+            placeholder="Write your message..."
+            required
+          ></textarea>
+
+          <button class="btn btn-primary" type="submit">
+            Send Message
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="container footer-content">
+
+      <div>
+        <h3>KHAN ISLAMIC CHANNEL</h3>
+        <p>
+          Spreading Islamic knowledge, reminders and beautiful
+          messages of peace and guidance.
+        </p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#islamic">Islamic</a>
+        <a href="#naat">Naat</a>
+        <a href="#videos">Videos</a>
+      </div>
+
+      <div>
+        <h3>Connect</h3>
+        <!-- Replace these # links with your real links -->
+        <a href="#" target="_blank">YouTube</a>
+        <a href="#" target="_blank">Instagram</a>
+        <a href="#" target="_blank">Facebook</a>
+      </div>
+
+    </div>
+
+    <div class="container copyright">
+      © <span id="year"></span> Khan Islamic Channel. All Rights Reserved.
+    </div>
+
+  </footer>
+
+
+  <!-- BACK TO TOP -->
+  <button id="topBtn">↑</button>
+
+
+  <script>
+
+    /* MOBILE MENU */
+
+    const menuBtn = document.getElementById("menuBtn");
+    const nav = document.getElementById("nav");
+
+    menuBtn.addEventListener("click", () => {
+      nav.classList.toggle("active");
+    });
+
+    document.querySelectorAll("nav a").forEach(link => {
+      link.addEventListener("click", () => {
+        nav.classList.remove("active");
+      });
+    });
+
+
+    /* CURRENT YEAR */
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+
+    /* BACK TO TOP */
+
+    const topBtn = document.getElementById("topBtn");
+
+    window.addEventListener("scroll", () => {
+
+      if (window.scrollY > 500) {
+        topBtn.style.display = "block";
+      } else {
+        topBtn.style.display = "none";
+      }
+
+    });
+
+    topBtn.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+
+
+    /* CONTACT FORM */
+
+    document.getElementById("contactForm")
+    <!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    Hello, World!
+  </h1>
+</body>
+</html>
